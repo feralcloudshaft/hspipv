@@ -1,0 +1,15 @@
+scenario,class,timer,rounds_baseline,rounds_candidate,baseline_p50_median_ns,baseline_p50_spread_pp,candidate_p50_median_ns,candidate_p50_spread_pp,p50_delta_pct,baseline_p99_median_ns,candidate_p99_median_ns,p99_delta_pct,baseline_mean_median_ns,candidate_mean_median_ns,verdict
+add_only,uncontended,single,5,5,1167.0,7.20,667.0,12.44,-42.84,66943.0,32591.0,-51.32,7868.4,4231.8,FASTER (separated)
+aggressive_walk,uncontended,batch,5,5,2885.0,57.54,2695.0,22.12,-6.59,5259.0,7223.0,37.35,2916.9,3086.4,NOISY
+cancel_only,uncontended,batch,5,5,907.0,19.51,848.0,25.35,-6.50,2125.0,1401.0,-34.07,961.3,843.3,NOISY
+contended_add_4t,contended,batch,5,5,2293.0,5.06,1377.0,7.33,-39.95,5115.0,3109.0,-39.22,2561.0,1471.7,OK
+contended_add_8t,contended,batch,5,5,3611.0,6.04,3447.0,3.42,-4.54,6043.0,7051.0,16.68,3779.0,3614.6,OK
+contended_add_listeners_4t,contended,batch,5,5,2119.0,57.48,1575.0,4.95,-25.67,3795.0,3277.0,-13.65,2232.5,1682.5,FASTER (separated)
+contended_add_listeners_8t,contended,batch,5,5,3873.0,7.69,4511.0,3.90,16.47,6571.0,6935.0,5.54,4011.6,4616.6,REGRESSION
+mass_cancel_burst,uncontended,single,5,5,885247.0,23.42,529407.0,7.11,-40.20,1620991.0,1127423.0,-30.45,915440.6,549639.4,FASTER (separated)
+mixed_70_20_10,uncontended,single,5,5,1042.0,4.03,542.0,15.31,-47.98,31759.0,15295.0,-51.84,3474.4,1865.0,FASTER (separated)
+replay_10k,uncontended,single,5,5,10354687.0,20.65,4202495.0,5.07,-59.41,13311999.0,5844991.0,-56.09,10484285.4,4295721.0,FASTER (separated)
+snapshot_create_10k,uncontended,single,5,5,402431.0,8.84,198655.0,4.64,-50.64,616447.0,262143.0,-57.48,418448.1,200581.4,OK
+snapshot_restore_10k,uncontended,single,5,5,11829247.0,4.22,3942399.0,4.78,-66.67,16252927.0,5091327.0,-68.67,12081616.9,4005833.2,OK
+stp_cancel_maker,uncontended,single,5,5,3543.0,52.92,1125.0,7.38,-68.25,6375.0,2751.0,-56.85,3673.2,1231.7,FASTER (separated)
+thin_book_sweep,uncontended,batch,5,5,508.0,101.77,300.0,5.67,-40.94,1333.0,775.0,-41.86,569.9,333.7,NOISY
